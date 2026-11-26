@@ -1,0 +1,10 @@
+/* WordPress core's #wpcontent only ever sets padding-left (20px), never a
+ * matching padding-right (confirmed stock behaviour on every wp-admin page,
+ * not something any active plugin overrides) — so without this, our content
+ * sits flush against the browser's right edge while the left side has a
+ * 20px gutter. Compensating here, scoped to our own mount root, keeps the
+ * fix local to this plugin's pages instead of touching WordPress core or
+ * any other plugin's screens. */
+.ed-admin-app {
+	margin-right: 20px;
+}

@@ -1,0 +1,79 @@
+.ed-admin-app .ed-settings-row {
+	display: flex;
+	align-items: flex-start;
+	gap: 24px;
+	padding: 20px 0;
+	border-bottom: 1px solid var( --ed-mist-2, #e6ebf2 );
+}
+
+.ed-admin-app .ed-settings-row.is-last {
+	border-bottom: 0;
+}
+
+.ed-admin-app .ed-settings-row:first-child {
+	padding-top: 0;
+}
+
+.ed-admin-app .ed-settings-row__text {
+	flex: 1;
+	min-width: 0;
+}
+
+.ed-admin-app .ed-settings-row__label-line {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.ed-admin-app .ed-settings-row__label {
+	font-size: 14.5px;
+	font-weight: 600;
+	color: var( --ed-ink, #1c2430 );
+}
+
+.ed-admin-app .ed-settings-row__help {
+	font-size: 13px;
+	color: var( --ed-ink-3, #8794a4 );
+	margin-top: 4px;
+	line-height: 1.5;
+}
+
+.ed-admin-app .ed-settings-row__control {
+	display: flex;
+	align-items: center;
+	padding-top: 2px;
+	flex-shrink: 0;
+}
+.ed-admin-app .ed-settings-row__control .ed-field__input{
+	min-width: 300px;
+}
+.ed-admin-app .ed-settings-row__info {
+	position: relative;
+	width: 16px;
+	height: 16px;
+	border-radius: 999px;
+	background: var( --ed-mist-2, #e6ebf2 );
+	color: var( --ed-ink-4, #78859a );
+	font-size: 10.5px;
+	font-weight: 700;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	cursor: help;
+}
+
+.ed-admin-app .ed-settings-row__tooltip {
+	position: absolute;
+	bottom: 26px;
+	left: -10px;
+	width: 230px;
+	background: var( --ed-ink, #1c2430 );
+	color: #eef3f9;
+	font-size: 12.5px;
+	font-weight: 400;
+	line-height: 1.5;
+	padding: 10px 12px;
+	border-radius: var( --ed-radius-control, 10px );
+	box-shadow: 0 8px 24px rgba( 24, 36, 54, 0.22 );
+	z-index: 5;
+}

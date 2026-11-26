@@ -1,0 +1,35 @@
+/*
+ * EcomDrama admin fonts, served by each plugin itself — no request to
+ * Google Fonts, which privacy or optimisation plugins often block and which
+ * sends the visitor's IP to a third party. Variable fonts, SIL Open Font
+ * License 1.1 (see the OFL-*.txt files next to the fonts).
+ *
+ * Files in assets/fonts/ (urls below are relative to this CSS).
+ *
+ * JetBrains Mono is subset to Latin, Cyrillic, punctuation, currency,
+ * arrows and math signs. Figtree has no Cyrillic: those letters fall back
+ * to the system font.
+ */
+@font-face {
+	font-family: 'Figtree';
+	font-style: normal;
+	font-weight: 300 900;
+	font-display: swap;
+	src: url( '../fonts/figtree-variable.woff2' ) format( 'woff2' );
+}
+
+@font-face {
+	font-family: 'Figtree';
+	font-style: italic;
+	font-weight: 300 900;
+	font-display: swap;
+	src: url( '../fonts/figtree-italic-variable.woff2' ) format( 'woff2' );
+}
+
+@font-face {
+	font-family: 'JetBrains Mono';
+	font-style: normal;
+	font-weight: 100 800;
+	font-display: swap;
+	src: url( '../fonts/jetbrains-mono-variable.woff2' ) format( 'woff2' );
+}

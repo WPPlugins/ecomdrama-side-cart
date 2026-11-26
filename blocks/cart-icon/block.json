@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "side-cart/cart-icon",
+	"title": "Side Cart — Mini cart icon",
+	"category": "woocommerce",
+	"description": "A mini cart icon that opens the Side Cart drawer, with the item count or cart total.",
+	"keywords": [ "cart", "mini cart", "side cart", "basket" ],
+	"textdomain": "ecomdrama-side-cart",
+	"icon": "cart",
+	"attributes": {
+		"icon": { "type": "string", "default": "" },
+		"badge": { "type": "string", "default": "" },
+		"label": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": false,
+		"color": { "text": true, "background": false },
+		"typography": { "fontSize": true }
+	},
+	"editorScript": "file:./index.js",
+	"style": "sc-cart-icon"
+}

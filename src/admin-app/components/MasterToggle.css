@@ -1,0 +1,55 @@
+.sc-admin-app .sc-master-toggle {
+	display: flex;
+	align-items: center;
+	gap: 11px;
+	cursor: pointer;
+	padding: 6px 12px 6px 10px;
+	border-radius: 11px;
+	border: 1px solid var( --ed-line, #dce3ec );
+	background: var( --ed-surface, #fafcfe );
+}
+
+.sc-admin-app .sc-master-toggle__track {
+	width: 36px;
+	height: 20px;
+	border-radius: var( --ed-radius-pill, 999px );
+	padding: 2px;
+	flex: 0 0 auto;
+	display: block;
+	background: var( --ed-line-strong, #c3cdda );
+	transition: background var( --ed-motion-fast, 120ms ) ease;
+}
+
+.sc-admin-app .sc-master-toggle__track.is-on {
+	background: var( --ed-azure, #2f62a8 );
+}
+
+.sc-admin-app .sc-master-toggle__knob {
+	display: block;
+	width: 19px;
+	height: 19px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba( 24, 36, 54, 0.3 );
+	transition: transform var( --ed-motion-fast, 120ms ) ease;
+}
+
+.sc-admin-app .sc-master-toggle__track.is-on .sc-master-toggle__knob {
+	transform: translateX( 17px );
+}
+
+.sc-admin-app .sc-master-toggle__text {
+	display: flex;
+	flex-direction: column;
+	line-height: 1.3;
+}
+
+.sc-admin-app .sc-master-toggle__label {
+	font-size: 13px;
+	font-weight: 700;
+}
+
+.sc-admin-app .sc-master-toggle__hint {
+	font-size: 11.5px;
+	color: var( --ed-ink-4, #78859a );
+}

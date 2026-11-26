@@ -1,0 +1,57 @@
+.sc-admin-app .sc-slots-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.sc-admin-app .sc-slots-list__item {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 10px 4px;
+	border-bottom: 1px solid var( --ed-line, #eef2f7 );
+	background: #fff;
+	cursor: grab;
+}
+
+.sc-admin-app .sc-slots-list__item:last-child {
+	border-bottom: none;
+}
+
+.sc-admin-app .sc-slots-list__item.is-dragging {
+	opacity: 0.5;
+}
+
+/* Header/Checkout & Totals — shown only so the merchant can see where the
+   reorderable slots sit relative to them, never draggable/toggleable. */
+.sc-admin-app .sc-slots-list__item--pinned {
+	cursor: default;
+	background: var( --ed-mist, #f6f8fb );
+}
+
+.sc-admin-app .sc-slots-list__item--pinned .sc-slots-list__label {
+	color: var( --ed-ink-3, #5a6675 );
+}
+
+.sc-admin-app .sc-slots-list__handle {
+	color: var( --ed-ink-4, #8794a4 );
+	font-size: 16px;
+	line-height: 1;
+}
+
+.sc-admin-app .sc-slots-list__label {
+	flex: 1 1 auto;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.sc-admin-app .sc-slots-list__required {
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+	color: var( --ed-ink-4, #8794a4 );
+	background: var( --ed-mist, #eef2f7 );
+	padding: 3px 8px;
+	border-radius: 999px;
+}

@@ -1,0 +1,1294 @@
+# Copyright (C) 2026 EcomDrama
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: EcomDrama Side Cart 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ecomdrama-side-cart\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-21T19:27:18+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ecomdrama-side-cart\n"
+
+#. Plugin Name of the plugin
+#: ecomdrama-side-cart.php
+#: includes/class-sidecart-ecosystem-menu.php:67
+msgid "EcomDrama Side Cart"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ecomdrama-side-cart.php
+msgid "https://ecomdrama.com/plugins/side-cart/"
+msgstr ""
+
+#. Description of the plugin
+#: ecomdrama-side-cart.php
+msgid "A slide-out cart drawer for WooCommerce: quantities, coupons, free-shipping progress, cross sell and a mini cart icon, without leaving the page."
+msgstr ""
+
+
+#. Author URI of the plugin
+#: ecomdrama-side-cart.php
+msgid "https://ecomdrama.com"
+msgstr ""
+
+#: ecomdrama-side-cart.php:77
+msgid "Side Cart requires WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-sidecart-assets.php:177
+#: templates/slots/cross-sell.php:146
+msgid "Add to cart"
+msgstr ""
+
+#: includes/class-sidecart-assets.php:178
+msgid "Adding…"
+msgstr ""
+
+#: includes/class-sidecart-assets.php:179
+msgid "Confirm & add"
+msgstr ""
+
+#: includes/class-sidecart-assets.php:180
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-sidecart-assets.php:181
+#: templates/slots/cart-items.php:128
+msgid "Decrease quantity"
+msgstr ""
+
+#: includes/class-sidecart-assets.php:182
+#: templates/slots/cart-items.php:137
+msgid "Increase quantity"
+msgstr ""
+
+#: includes/class-sidecart-assets.php:183
+msgid "Loading options…"
+msgstr ""
+
+#: includes/class-sidecart-assets.php:184
+msgid "Could not load product options. Please try again."
+msgstr ""
+
+#: includes/class-sidecart-assets.php:185
+msgid "Quantity"
+msgstr ""
+
+#: includes/class-sidecart-assets.php:186
+#: includes/class-sidecart-cart-ajax.php:176
+msgid "This option could not be added to your cart."
+msgstr ""
+
+#: includes/class-sidecart-cart-ajax.php:68
+#: includes/class-sidecart-cart-ajax.php:94
+msgid "This item is no longer in your cart."
+msgstr ""
+
+#: includes/class-sidecart-cart-ajax.php:72
+msgid "This item cannot be changed."
+msgstr ""
+
+#: includes/class-sidecart-cart-ajax.php:78
+msgid "That quantity is not available."
+msgstr ""
+
+#: includes/class-sidecart-cart-ajax.php:90
+msgid "This item cannot be removed."
+msgstr ""
+
+#: includes/class-sidecart-cart-ajax.php:106
+msgid "Please enter a coupon code."
+msgstr ""
+
+#: includes/class-sidecart-cart-ajax.php:114
+msgid "This coupon could not be applied."
+msgstr ""
+
+#: includes/class-sidecart-cart-ajax.php:128
+msgid "This coupon could not be removed."
+msgstr ""
+
+#: includes/class-sidecart-cart-ajax.php:145
+msgid "This product is no longer available."
+msgstr ""
+
+#: includes/class-sidecart-cart-ajax.php:151
+msgid "This product is out of stock."
+msgstr ""
+
+#: includes/class-sidecart-cart-icon.php:224
+#: includes/class-sidecart-trigger-renderer.php:62
+msgid "Open cart"
+msgstr ""
+
+#. translators: %s: formatted amount saved.
+#: includes/class-sidecart-cart-savings.php:118
+#, php-format
+msgid "You save %s on this order"
+msgstr ""
+
+#: includes/class-sidecart-catalog.php:213
+#: includes/class-sidecart-ecosystem-menu.php:66
+#: includes/class-sidecart-ecosystem-menu.php:144
+#: src/admin-app/app.js:72
+msgid "Side Cart"
+msgstr ""
+
+#: includes/class-sidecart-catalog.php:214
+msgid "Replace the WooCommerce cart page with a fast cart drawer that keeps selling — free-shipping progress, cross sell and rewards included."
+msgstr ""
+
+#: includes/class-sidecart-catalog.php:219
+#: templates/dashboard.php:131
+#: src/admin-app/components/IntegrationsTab.js:66
+#: src/admin-app/components/SlotsTab.js:14
+msgid "Progressive Discount"
+msgstr ""
+
+#: includes/class-sidecart-catalog.php:220
+msgid "Reward bigger baskets with discount levels that unlock as the cart grows — and show shoppers how close the next one is."
+msgstr ""
+
+#: includes/class-sidecart-catalog.php:225
+#: templates/dashboard.php:135
+msgid "Smart Cross Sell"
+msgstr ""
+
+#: includes/class-sidecart-catalog.php:226
+msgid "Show product bundles that belong together, with smart fallback rules for everything you have not curated by hand."
+msgstr ""
+
+#: includes/class-sidecart-catalog.php:231
+msgid "Converting Checkout"
+msgstr ""
+
+#: includes/class-sidecart-catalog.php:232
+msgid "A proven checkout for WooCommerce: express pay first, fewer fields, a clear summary — and an order bump that adds to every basket."
+msgstr ""
+
+#: includes/class-sidecart-catalog.php:237
+#: templates/dashboard.php:139
+msgid "EcomDrama Analytics"
+msgstr ""
+
+#: includes/class-sidecart-catalog.php:238
+msgid "See what your store sells, where orders come from and how much each EcomDrama plugin really adds — straight from your order history."
+msgstr ""
+
+#: includes/class-sidecart-drawer-renderer.php:155
+msgid "Your cart is empty"
+msgstr ""
+
+#: includes/class-sidecart-drawer-renderer.php:156
+msgid "Looks like you haven't added anything yet."
+msgstr ""
+
+#: includes/class-sidecart-drawer-renderer.php:157
+#: templates/slots/checkout.php:121
+#: src/admin-app/components/StylingTab.js:361
+msgid "Continue shopping"
+msgstr ""
+
+#. translators: %s: link to the plugin's review form on wordpress.org
+#: includes/class-sidecart-ecosystem-menu.php:54
+#, php-format
+msgid "Enjoying Side Cart? Please rate it %s on WordPress.org — it helps other stores find it."
+msgstr ""
+
+#: includes/class-sidecart-ecosystem-menu.php:68
+msgid "An AJAX slide-out cart drawer with quantity/coupon management and free-shipping progress."
+msgstr ""
+
+#: includes/class-sidecart-ecosystem-menu.php:106
+#: includes/class-sidecart-ecosystem-menu.php:107
+#: templates/dashboard.php:50
+msgid "EcomDrama"
+msgstr ""
+
+#: includes/class-sidecart-ecosystem-menu.php:133
+msgid "EcomDrama Dashboard"
+msgstr ""
+
+#: includes/class-sidecart-ecosystem-menu.php:134
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-sidecart-ecosystem-menu.php:143
+msgid "Side Cart for WooCommerce"
+msgstr ""
+
+#: includes/class-sidecart-rest-controller.php:60
+msgid "You are not allowed to manage Side Cart."
+msgstr ""
+
+#: includes/class-sidecart-trigger-renderer.php:51
+msgid "Shopping cart"
+msgstr ""
+
+#: includes/class-sidecart-trigger-renderer.php:100
+#: templates/slots/cross-sell.php:134
+#: templates/slots/cross-sell.php:138
+msgid "Choose options"
+msgstr ""
+
+#: includes/class-sidecart-trigger-renderer.php:104
+msgid "Close"
+msgstr ""
+
+#: includes/class-sidecart-variation-picker.php:190
+msgid "This option is no longer available."
+msgstr ""
+
+#: includes/class-sidecart-variation-picker.php:206
+msgid "Please choose all options."
+msgstr ""
+
+#: templates/dashboard.php:21
+msgid "Cart · Drawer"
+msgstr ""
+
+#: templates/dashboard.php:22
+msgid "Cart · Rewards"
+msgstr ""
+
+#: templates/dashboard.php:23
+msgid "Product · Upsell"
+msgstr ""
+
+#: templates/dashboard.php:24
+msgid "Checkout · Layouts"
+msgstr ""
+
+#: templates/dashboard.php:25
+msgid "Store · Reports"
+msgstr ""
+
+#. translators: 1: site domain, 2: WooCommerce version
+#: templates/dashboard.php:55
+#, php-format
+msgid "%1$s · WooCommerce %2$s"
+msgstr ""
+
+#: templates/dashboard.php:65
+msgid "License"
+msgstr ""
+
+#: templates/dashboard.php:67
+#: src/admin-app/app.js:77
+msgid "Docs"
+msgstr ""
+
+#: templates/dashboard.php:68
+msgid "Support"
+msgstr ""
+
+#: templates/dashboard.php:74
+msgid "Enjoying Side Cart? A rating on WordPress.org helps other stores find it — and keeps it free."
+msgstr ""
+
+#: templates/dashboard.php:75
+msgid "Rate Side Cart"
+msgstr ""
+
+#: templates/dashboard.php:75
+#: templates/dashboard.php:186
+#: src/admin-app/app.js:37
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: templates/dashboard.php:80
+msgid "A toolkit for the whole shopping journey"
+msgstr ""
+
+#: templates/dashboard.php:81
+msgid "Your shop already looks great. EcomDrama makes it convert like it does."
+msgstr ""
+
+#: templates/dashboard.php:83
+msgid "EcomDrama is one toolkit for that room. A drawer instead of a dead-end page, a reward ladder the shopper can actually see, an offer that arrives while the card is still in hand. The plugins share one visual language and know about each other, so they never stack two nudges on the same shopper."
+msgstr ""
+
+#: templates/dashboard.php:86
+#: templates/dashboard.php:186
+#: src/admin-app/app.js:29
+msgid "Learn more"
+msgstr ""
+
+#: templates/dashboard.php:87
+msgid "Read the playbook"
+msgstr ""
+
+#: templates/dashboard.php:92
+msgid "Add, don't discount"
+msgstr ""
+
+#: templates/dashboard.php:93
+msgid "The ladder rewards a bigger basket instead of shaving margin off the one you already had."
+msgstr ""
+
+#: templates/dashboard.php:96
+msgid "Never break the flow"
+msgstr ""
+
+#: templates/dashboard.php:97
+msgid "Variations, cross-sell and quantity all resolve inside the drawer — no reload, no lost place."
+msgstr ""
+
+#: templates/dashboard.php:100
+msgid "Looks like your shop"
+msgstr ""
+
+#: templates/dashboard.php:101
+msgid "Your colours, icons and texts, set in one place with a live preview. No builder, no template overrides."
+msgstr ""
+
+#: templates/dashboard.php:108
+msgid "Three moments, one bigger order"
+msgstr ""
+
+#: templates/dashboard.php:112
+msgid "The drawer opens"
+msgstr ""
+
+#: templates/dashboard.php:113
+msgid "Add to cart slides the cart out instead of navigating away. The shopper is still on the product they liked."
+msgstr ""
+
+#: templates/dashboard.php:117
+msgid "The ladder shows the gap"
+msgstr ""
+
+#: templates/dashboard.php:117
+msgid "with Progressive Discount"
+msgstr ""
+
+#: templates/dashboard.php:118
+msgid "\"14 € to 10% off\" is a concrete task, and the bar moves as the basket does."
+msgstr ""
+
+#: templates/dashboard.php:122
+msgid "Cross-sell closes it"
+msgstr ""
+
+#: templates/dashboard.php:123
+msgid "\"You may also like\" offers something in that price gap — added in place, variations included."
+msgstr ""
+
+#: templates/dashboard.php:128
+msgid "Better together"
+msgstr ""
+
+#: templates/dashboard.php:132
+msgid "Its reward bar shows inside the drawer, so shoppers see what the next item unlocks."
+msgstr ""
+
+#: templates/dashboard.php:136
+msgid "Bundles on the product page; their gifts stay locked in the drawer."
+msgstr ""
+
+#: templates/dashboard.php:140
+msgid "Shows what the drawer’s cross sell really sells. Free with a paid EcomDrama licence."
+msgstr ""
+
+#: templates/dashboard.php:148
+msgid "The EcomDrama shelf"
+msgstr ""
+
+#. translators: 1: number of active EcomDrama plugins, 2: number of EcomDrama plugins
+#: templates/dashboard.php:154
+#, php-format
+msgid "%1$d of %2$d active"
+msgid_plural "%1$d of %2$d active"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/dashboard.php:162
+msgid "Every EcomDrama plugin. The ones on this site open their settings; the others open their page on ecomdrama.com."
+msgstr ""
+
+#: templates/dashboard.php:177
+msgid "Active"
+msgstr ""
+
+#: templates/dashboard.php:184
+msgid "Configure"
+msgstr ""
+
+#: templates/dashboard.php:194
+msgid "Coming next"
+msgstr ""
+
+#: templates/dashboard.php:198
+msgid "Bundles & Quantity Discounts is next. Leave your email to hear when it is out."
+msgstr ""
+
+#: templates/dashboard.php:199
+msgid "Get told first"
+msgstr ""
+
+#. translators: %s: product name
+#: templates/slots/cart-items.php:143
+#, php-format
+msgid "Remove %s from cart"
+msgstr ""
+
+#. translators: %s: formatted savings amount, e.g. "€5.00"
+#: templates/slots/cart-items.php:162
+#, php-format
+msgid "Save %s"
+msgstr ""
+
+#: templates/slots/checkout.php:63
+msgid "Subtotal"
+msgstr ""
+
+#: templates/slots/checkout.php:82
+#: src/admin-app/components/StylingTab.js:15
+msgid "Total"
+msgstr ""
+
+#: templates/slots/checkout.php:94
+msgid "Shipping and taxes calculated at checkout."
+msgstr ""
+
+#: templates/slots/checkout.php:107
+msgid "Checkout"
+msgstr ""
+
+#: templates/slots/coupon.php:27
+#: src/admin-app/components/StylingTab.js:326
+msgid "Add your discount code"
+msgstr ""
+
+#: templates/slots/coupon.php:40
+#: templates/slots/coupon.php:41
+msgid "Code"
+msgstr ""
+
+#: templates/slots/coupon.php:44
+msgid "Apply"
+msgstr ""
+
+#: templates/slots/cross-sell.php:30
+#: src/admin-app/components/CrossSellTab.js:118
+msgid "You may also like"
+msgstr ""
+
+#: templates/slots/cross-sell.php:73
+msgid "On sale"
+msgstr ""
+
+#: templates/slots/cross-sell.php:75
+#: templates/slots/cross-sell.php:118
+msgid "Out of stock"
+msgstr ""
+
+#: templates/slots/cross-sell.php:160
+msgid "Previous"
+msgstr ""
+
+#: templates/slots/cross-sell.php:161
+msgid "Next"
+msgstr ""
+
+#: templates/slots/free-shipping.php:26
+msgid "You’ve unlocked FREE shipping!"
+msgstr ""
+
+#. translators: %s: amount remaining, already formatted as a WooCommerce price
+#: templates/slots/free-shipping.php:34
+#, php-format
+msgid "Add %s more to get free shipping"
+msgstr ""
+
+#: templates/slots/header.php:13
+#: src/admin-app/components/StylingTab.js:314
+msgid "Your cart"
+msgstr ""
+
+#. translators: %d: number of products in the cart
+#: templates/slots/header.php:25
+#, php-format
+msgid "(%d product)"
+msgid_plural "(%d products)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/slots/header.php:33
+msgid "Close cart"
+msgstr ""
+
+#: blocks/cart-icon/index.js:12
+#: blocks/cart-icon/index.js:21
+msgid "Default (from Side Cart settings)"
+msgstr ""
+
+#: blocks/cart-icon/index.js:13
+msgid "Icon 1"
+msgstr ""
+
+#: blocks/cart-icon/index.js:14
+msgid "Icon 2"
+msgstr ""
+
+#: blocks/cart-icon/index.js:15
+msgid "Icon 3"
+msgstr ""
+
+#: blocks/cart-icon/index.js:16
+msgid "Icon 4"
+msgstr ""
+
+#: blocks/cart-icon/index.js:17
+msgid "Icon 5"
+msgstr ""
+
+#: blocks/cart-icon/index.js:22
+msgid "Item count"
+msgstr ""
+
+#: blocks/cart-icon/index.js:23
+msgid "Cart total"
+msgstr ""
+
+#: blocks/cart-icon/index.js:24
+msgid "Count and total"
+msgstr ""
+
+#: blocks/cart-icon/index.js:25
+#: src/admin-app/components/StylingTab.js:17
+msgid "Icon only"
+msgstr ""
+
+#: blocks/cart-icon/index.js:47
+#: src/admin-app/components/GeneralTab.js:179
+#: src/admin-app/components/StylingTab.js:189
+msgid "Mini cart icon"
+msgstr ""
+
+#: blocks/cart-icon/index.js:48
+#: src/admin-app/components/StylingTab.js:144
+#: src/admin-app/components/StylingTab.js:195
+msgid "Icon"
+msgstr ""
+
+#: blocks/cart-icon/index.js:49
+#: src/admin-app/components/StylingTab.js:149
+#: src/admin-app/components/StylingTab.js:200
+msgid "Shows"
+msgstr ""
+
+#: blocks/cart-icon/index.js:51
+#: src/admin-app/components/StylingTab.js:206
+msgid "Text next to the icon"
+msgstr ""
+
+#: blocks/cart-icon/index.js:52
+msgid "Leave empty to use the text from Side Cart settings."
+msgstr ""
+
+#: src/admin-app/app.js:17
+msgid "General"
+msgstr ""
+
+#: src/admin-app/app.js:18
+msgid "Slots"
+msgstr ""
+
+#: src/admin-app/app.js:19
+msgid "Styling"
+msgstr ""
+
+#: src/admin-app/app.js:20
+msgid "Cross-sell"
+msgstr ""
+
+#: src/admin-app/app.js:21
+msgid "Integrations"
+msgstr ""
+
+#: src/admin-app/app.js:22
+msgid "Explore more"
+msgstr ""
+
+#: src/admin-app/app.js:27
+msgid "More from EcomDrama"
+msgstr ""
+
+#: src/admin-app/app.js:28
+msgid "Other WooCommerce tools from the same team — built to look, feel and work together."
+msgstr ""
+
+#: src/admin-app/app.js:30
+msgid "Installed"
+msgstr ""
+
+#: src/admin-app/app.js:31
+msgid "Open"
+msgstr ""
+
+#: src/admin-app/app.js:32
+msgid "You already have every EcomDrama plugin. Thank you!"
+msgstr ""
+
+#: src/admin-app/app.js:33
+msgid "The plugin list could not be loaded right now."
+msgstr ""
+
+#: src/admin-app/app.js:34
+msgid "See the whole EcomDrama ecosystem"
+msgstr ""
+
+#: src/admin-app/app.js:35
+msgid "Pricing, live demos and what is coming next — all on ecomdrama.com."
+msgstr ""
+
+#: src/admin-app/app.js:36
+msgid "Visit ecomdrama.com"
+msgstr ""
+
+#: src/admin-app/app.js:42
+msgid "Dismiss"
+msgstr ""
+
+#: src/admin-app/app.js:65
+msgid "Could not update the status. Please try again."
+msgstr ""
+
+#: src/admin-app/app.js:76
+msgid "Switch EcomDrama plugin"
+msgstr ""
+
+#: src/admin-app/app.js:81
+msgid "Side Cart sections"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:17
+msgid "Specific products"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:18
+msgid "Product category"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:19
+msgid "Product tag"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:23
+msgid "Default"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:24
+msgid "Price: Low to High"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:25
+msgid "Price: High to Low"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:26
+msgid "Random"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:27
+msgid "Manual"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:31
+msgid "List"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:32
+msgid "Slider"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:33
+msgid "Grid"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:60
+#: src/admin-app/components/GeneralTab.js:40
+#: src/admin-app/components/IntegrationsTab.js:34
+#: src/admin-app/components/SlotsTab.js:54
+#: src/admin-app/components/StylingTab.js:84
+msgid "Loading…"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:87
+#: src/admin-app/components/SaveFooter.js:44
+#: src/admin-app/components/SlotsTab.js:85
+msgid "Saved."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:91
+#: src/admin-app/components/SaveFooter.js:48
+#: src/admin-app/components/SlotsTab.js:89
+msgid "Could not save settings. Please try again."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:100
+msgid "Products, in the order they appear"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:101
+msgid "Categories to draw from"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:102
+msgid "Tags to draw from"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:107
+#: src/admin-app/components/SlotsTab.js:16
+msgid "Cross-sell section"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:109
+msgid "Side Cart's own product recommendations. Turn this slot on or off, and reorder it, from the Slots tab."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:113
+msgid "Title"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:114
+msgid "Leave empty to use the default \"You may also like\"."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:125
+msgid "Description"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:126
+msgid "Optional, shown under the title."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:136
+msgid "Product source"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:137
+msgid "The source of the products to display in the cross sell section."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:162
+msgid "Maximum products"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:163
+msgid "Side Cart's drawer is a narrow space — 4 is the ceiling."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:180
+msgid "Exclude products already in cart"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:181
+msgid "Exclude products that are already in the cart from the cross sell section."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:191
+msgid "Exclude out of stock"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:192
+msgid "Exclude products that are out of stock from the cross sell section."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:202
+msgid "Product order"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:203
+msgid "Manual reordering uses the picker list above (drag to reorder)."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:203
+msgid "The order of the products in the cross sell section. ⚠ Manual reordering works only for \"Specific products\" source."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:219
+msgid "Display layout"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:220
+msgid "How the products are displayed in the cross sell section."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:232
+msgid "Product card elements"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:235
+msgid "Rating and short description are off by default — in a narrow drawer they turn a card into a paragraph."
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:239
+msgid "Image"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:243
+msgid "Name*"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:247
+msgid "Price*"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:251
+msgid "Sale price"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:255
+msgid "Rating"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:259
+msgid "Short description"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:263
+msgid "Add to cart*"
+msgstr ""
+
+#: src/admin-app/components/CrossSellTab.js:270
+#: src/admin-app/components/SaveFooter.js:55
+#: src/admin-app/components/SlotsTab.js:155
+msgid "Save settings"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:62
+msgid "Cart drawer behaviour"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:63
+msgid "What the drawer does when products are added."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:66
+msgid "AJAX add to cart on product page"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:67
+msgid "WooCommerce only does this automatically for shop/category page buttons — without it, the single product page's own \"Add to cart\" reloads the whole page instead of updating the drawer."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:72
+msgid "Auto-open on add to cart"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:73
+msgid "Slide the drawer open automatically whenever a product is added to the cart."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:126
+msgid "Where shoppers open the cart"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:127
+msgid "These all work together — turn on as many as you need."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:130
+#: src/admin-app/components/StylingTab.js:138
+msgid "Floating button"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:131
+msgid "A cart button that stays in a corner of the screen."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:132
+msgid "Its icon and what it shows: Styling → Floating button."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:135
+msgid "Show the floating button"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:142
+#: src/admin-app/components/StylingTab.js:225
+msgid "Position"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:145
+msgid "Bottom right"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:146
+msgid "Bottom left"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:155
+msgid "Your theme’s cart icon"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:156
+msgid "Clicks on the theme’s own cart icon and on links to the cart page open the drawer instead, and the theme’s own mini-cart stays closed. Works with Storefront, Astra, Kadence, Blocksy, Flatsome, Divi, OceanWP, Elementor and WooCommerce’s Mini-Cart block."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:159
+msgid "Open the drawer from the theme’s cart icon"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:166
+msgid "Other cart icons"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:167
+msgid "For a theme not listed above: the CSS selector of its cart icon, one per line — for example .my-header-cart"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:175
+msgid "Your theme shows a cart icon? Use the switch above. It doesn’t? Add the mini cart icon below — using both shows two cart icons."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:180
+msgid "Side Cart’s own cart icon with the item count or total, for a header or menu without one."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:181
+msgid "Its icon, what it shows and its text: Styling → Mini cart icon."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:184
+msgid "Add to a menu"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:185
+msgid "At the end of the menu."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:188
+msgid "Don’t add"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:194
+msgid "Next to the header navigation"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:196
+msgid "A menu location of another theme"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:203
+msgid "Place it anywhere"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:204
+msgid "The shortcode works wherever shortcodes do (classic widgets, page builders); in the block editor and Site Editor use the “Side Cart — Mini cart icon” block. Their icon, badge and label attributes or block settings change the look of one icon."
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:209
+msgid "Copied"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:209
+msgid "Copy"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:218
+msgid "Your own link or button"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:221
+msgid "Always on, nothing to set: a menu item or link to"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:223
+msgid "or any element with the CSS class"
+msgstr ""
+
+#: src/admin-app/components/GeneralTab.js:223
+msgid "or the attribute"
+msgstr ""
+
+#: src/admin-app/components/IntegrationsTab.js:51
+msgid "Could not update this integration. Please try again."
+msgstr ""
+
+#: src/admin-app/components/IntegrationsTab.js:60
+msgid "Ecom drama ecosystem integrations"
+msgstr ""
+
+#: src/admin-app/components/IntegrationsTab.js:62
+msgid "Side Cart consumes data from other EcomDrama plugins."
+msgstr ""
+
+#: src/admin-app/components/IntegrationsTab.js:67
+msgid "Cart-value reward campaigns: discounts, free shipping and gifts."
+msgstr ""
+
+#: src/admin-app/components/IntegrationsTab.js:74
+msgid "If an integration returns invalid data, Side Cart hides that slot for the session, logs it once, and carries on — a broken integration never breaks the cart."
+msgstr ""
+
+#: src/admin-app/components/IntegrationsTab.js:82
+msgid "Not installed"
+msgstr ""
+
+#: src/admin-app/components/IntegrationsTab.js:86
+msgid "Installed · Enabled"
+msgstr ""
+
+#: src/admin-app/components/IntegrationsTab.js:87
+msgid "Installed · Disabled"
+msgstr ""
+
+#: src/admin-app/components/MasterToggle.js:18
+msgid "Turns the cart drawer on or off storefront-wide"
+msgstr ""
+
+#: src/admin-app/components/MasterToggle.js:25
+msgid "Plugin on"
+msgstr ""
+
+#: src/admin-app/components/MasterToggle.js:25
+msgid "Plugin off"
+msgstr ""
+
+#: src/admin-app/components/MasterToggle.js:29
+msgid "Drawer is active on the site"
+msgstr ""
+
+#: src/admin-app/components/MasterToggle.js:30
+msgid "Drawer is inactive on the site"
+msgstr ""
+
+#: src/admin-app/components/MultiPicker.js:105
+#, js-format
+msgid "Remove %s"
+msgstr ""
+
+#: src/admin-app/components/MultiPicker.js:116
+#, js-format
+msgid "Maximum of %d reached."
+msgstr ""
+
+#: src/admin-app/components/MultiPicker.js:122
+#, js-format
+msgid "Add (%1$d/%2$d)"
+msgstr ""
+
+#: src/admin-app/components/SlotsTab.js:12
+msgid "Cart Items"
+msgstr ""
+
+#: src/admin-app/components/SlotsTab.js:13
+msgid "Free Shipping Progress"
+msgstr ""
+
+#: src/admin-app/components/SlotsTab.js:15
+msgid "Coupon"
+msgstr ""
+
+#: src/admin-app/components/SlotsTab.js:37
+msgid "Header"
+msgstr ""
+
+#: src/admin-app/components/SlotsTab.js:38
+msgid "Checkout & Totals"
+msgstr ""
+
+#: src/admin-app/components/SlotsTab.js:103
+msgid "Cart content slots"
+msgstr ""
+
+#: src/admin-app/components/SlotsTab.js:105
+msgid "Drag to reorder. Cart Items is always shown; optional slots can be turned off. Header and Checkout & Totals are shown for orientation only — they're fixed at the top/bottom of the drawer and can't be moved."
+msgstr ""
+
+#: src/admin-app/components/SlotsTab.js:112
+#: src/admin-app/components/SlotsTab.js:135
+#: src/admin-app/components/SlotsTab.js:149
+msgid "Required"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:14
+msgid "Count"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:16
+msgid "Both"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:56
+msgid "None"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:139
+msgid "The cart button in a corner of the screen. Turn it on and choose the corner under General → Where shoppers open the cart."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:150
+#: src/admin-app/components/StylingTab.js:201
+msgid "The number of items in the cart, the cart total, both, or the icon alone."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:155
+msgid "Use this icon in the Checkout button too"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:156
+msgid "Shows the floating button’s icon (if any) to the left of the \"Checkout\" label in the drawer."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:190
+msgid "Side Cart’s icon for a header or menu — added to a menu, or with the shortcode or block (General → Where shoppers open the cart). It takes the colour and size of the text around it."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:207
+msgid "Optional, for example “Cart”."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:220
+msgid "Drawer styling"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:222
+msgid "The look of the cart drawer on the site."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:226
+msgid "The position of the cart drawer on the site."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:230
+msgid "Left"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:231
+msgid "Right"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:240
+msgid "Width"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:241
+msgid "The width of the cart drawer."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:258
+msgid "Corner radius"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:259
+msgid "The radius of the corners of the cart drawer."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:276
+msgid "Corner style"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:277
+msgid "Applies to the product image, quantity stepper, coupon field/button and checkout button."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:281
+msgid "Sharp"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:282
+msgid "Rounded"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:291
+msgid "Accent color"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:292
+msgid "Used for the checkout button, the free-shipping progress bar and the mini cart icon’s count."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:297
+msgid "Product image size"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:298
+msgid "The size of the product images in the cart drawer."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:309
+msgid "Header title"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:310
+msgid "Leave empty to use the default \"Your cart\"."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:321
+msgid "Coupon label"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:322
+msgid "Leave empty to use the default \"Add your discount code\"."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:333
+msgid "Show total in Checkout button"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:334
+msgid "Adds the cart total after the \"Checkout\" label, e.g. \"Checkout €40.00\"."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:344
+msgid "Continue shopping button"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:345
+msgid "A button under Checkout that closes the cart drawer, so shoppers can add a product and keep browsing. Useful for stores with many products."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:356
+msgid "Continue shopping text"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:357
+msgid "Leave empty to use the default \"Continue shopping\"."
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:369
+msgid "Animate open/close"
+msgstr ""
+
+#: src/admin-app/components/StylingTab.js:370
+msgid "Animate the cart drawer when it is opened or closed with a smooth slide transition."
+msgstr ""
+
+#: blocks/cart-icon/block.json
+msgctxt "block title"
+msgid "Side Cart — Mini cart icon"
+msgstr ""
+
+#: blocks/cart-icon/block.json
+msgctxt "block description"
+msgid "A mini cart icon that opens the Side Cart drawer, with the item count or cart total."
+msgstr ""
+
+#: blocks/cart-icon/block.json
+msgctxt "block keyword"
+msgid "cart"
+msgstr ""
+
+#: blocks/cart-icon/block.json
+msgctxt "block keyword"
+msgid "mini cart"
+msgstr ""
+
+#: blocks/cart-icon/block.json
+msgctxt "block keyword"
+msgid "side cart"
+msgstr ""
+
+#: blocks/cart-icon/block.json
+msgctxt "block keyword"
+msgid "basket"
+msgstr ""

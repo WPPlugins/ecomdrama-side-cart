@@ -1,0 +1,42 @@
+/* Pure CSS override for @wordpress/components' <Notice> — kept for its
+ * dismiss/ARIA behaviour, restyled to the design system. Shared between
+ * admin-app and settings-app (both import this once at their entry point),
+ * scoped under .ed-admin-app for the same specificity reasons as the rest
+ * of shared/ui. */
+.ed-admin-app .components-notice {
+	font-family: var( --ed-font-ui, inherit );
+	font-size: 13.5px;
+	border-radius: var( --ed-radius-control, 10px );
+	padding: 12px 16px;
+	margin-bottom: 16px;
+	color: var( --ed-ink, #1c2430 );
+	background-color: var( --ed-mist, #eef2f7 );
+}
+
+.ed-admin-app .components-notice.is-success {
+	background-color: var( --ed-olive-wash, #e8f2ea );
+	color: var( --ed-olive, #4e7a3e );
+}
+
+.ed-admin-app .components-notice.is-warning {
+	background-color: var( --ed-amber-wash, #fbf0dc );
+	color: var( --ed-amber, #b87503 );
+}
+
+.ed-admin-app .components-notice.is-error {
+	background-color: var( --ed-rust-wash, #fbe9e7 );
+	color: var( --ed-rust, #b23a2e );
+}
+
+.ed-admin-app .components-notice__dismiss {
+	color: currentColor;
+	opacity: 0.6;
+}
+
+.ed-admin-app .components-notice__dismiss:hover {
+	opacity: 1;
+	background-color: transparent;
+}
+.ed-admin-app .components-notice .components-notice__content ul li:first-child {
+	margin-bottom: 0 !important;
+}

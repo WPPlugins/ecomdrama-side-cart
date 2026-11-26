@@ -1,0 +1,41 @@
+.ed-admin-app .pd-plugin-tabs {
+	display: flex;
+	gap: 4px;
+	margin-bottom: 16px;
+	/* border-bottom: 1px solid var( --ed-line, #dce3ec ); */
+	font-family: var( --ed-font-ui, inherit );
+	background: #fff;
+    border: 1px solid var(--ed-line, #dce3ec);
+    border-top: none;
+    padding: 10px 20px 20px 20px;
+    border-radius: 0 0 var(--ed-radius-card, 16px) var(--ed-radius-card, 16px);
+	/* Scroll sideways on narrow screens instead of widening the page. */
+	overflow-x: auto;
+}
+
+.ed-admin-app .pd-plugin-tabs__tab {
+	display: inline-block;
+	flex: 0 0 auto;
+	white-space: nowrap;
+	padding: 10px 16px;
+	text-decoration: none;
+	color: var( --ed-ink-2, #5a6675 );
+	font-weight: 500;
+	font-size: 14px;
+	border-bottom: 2px solid transparent;
+	margin-bottom: -1px;
+}
+.ed-admin-app .pd-plugin-tabs__tab:focus{
+	outline: none;
+	box-shadow: none;
+}
+
+.ed-admin-app .pd-plugin-tabs__tab:hover {
+	color: var( --ed-ink, #1c2430 );
+}
+
+.ed-admin-app .pd-plugin-tabs__tab.is-active {
+	color: var( --ed-azure, #2f62a8 );
+	border-bottom-color: var( --ed-azure, #2f62a8 );
+	font-weight: 600;
+}

@@ -1,0 +1,132 @@
+.ed-admin-app .pd-app-header {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 14px 22px;
+	background: var( --ed-paper, #fff );
+	border: 1px solid var( --ed-line, #dce3ec );
+	margin-bottom: 0px;
+    border-radius: var(--ed-radius-card, 16px) var(--ed-radius-card, 16px) 0 0;
+    margin-top: 20px;
+}
+
+.ed-admin-app .pd-app-header__brand {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.ed-admin-app .pd-app-header__logo {
+	width: 30px;
+	height: 30px;
+	border-radius: 8px;
+	display: block;
+}
+
+.ed-admin-app .pd-app-header__name {
+	font-size: 14.5px;
+	font-weight: 700;
+	color: var( --ed-ink, #1c2430 );
+	font-family: var( --ed-font-ui, inherit );
+}
+
+.ed-admin-app .pd-app-header__license {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin-left: 4px;
+	padding: 3px 9px;
+	border-radius: 999px;
+	font-size: 11.5px;
+	font-weight: 600;
+	line-height: 1.2;
+	text-decoration: none !important;
+	border: 1px solid transparent;
+}
+
+.ed-admin-app .pd-app-header__license.is-active {
+	color: #1f6b3a;
+	background: #e8f6ed;
+	border-color: #b8dfc8;
+}
+
+.ed-admin-app .pd-app-header__license.is-inactive {
+	color: #7a4b12;
+	background: #fff4e5;
+	border-color: #f0d4a8;
+}
+
+.ed-admin-app .pd-app-header__license-dot {
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	flex-shrink: 0;
+}
+
+.ed-admin-app .pd-app-header__license.is-active .pd-app-header__license-dot {
+	background: #2ea44f;
+}
+
+.ed-admin-app .pd-app-header__license.is-inactive .pd-app-header__license-dot {
+	background: #d48806;
+}
+
+.ed-admin-app .pd-app-header__actions {
+	margin-left: auto;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.ed-admin-app .pd-app-header__switcher {
+	position: relative;
+}
+
+.ed-admin-app .pd-app-header__switcher-toggle {
+	border: 0;
+	background: transparent;
+	cursor: pointer;
+	padding: 0 5px;
+	font-size: 22px;
+	color: var( --ed-ink-3, #8794a4 );
+	border: 1px solid var(--ed-line-strong, #c3cdda);
+	border-radius: 6px;
+	line-height: 1;
+}
+.ed-admin-app .pd-app-header__switcher-toggle span{
+	position: relative;
+	top: -2px;
+}
+.ed-admin-app .pd-app-header__switcher-toggle:hover {
+	color: var( --ed-ink, #1c2430 );
+}
+
+.ed-admin-app .pd-app-header__switcher-menu {
+	position: absolute;
+	top: 26px;
+	left: 0;
+	z-index: 40;
+	min-width: 190px;
+	background: #fff;
+	border: 1px solid var( --ed-line, #dce3ec );
+	border-radius: 10px;
+	box-shadow: 0 6px 18px rgba( 28, 40, 60, 0.14 );
+	padding: 6px;
+	display: flex;
+	flex-direction: column;
+}
+
+.ed-admin-app .pd-app-header__switcher-item {
+	display: block;
+	padding: 8px 10px;
+	border-radius: 7px;
+	font-size: 13px;
+	font-weight: 600;
+	color: var( --ed-ink, #1c2430 );
+	text-decoration: none !important;
+}
+
+.ed-admin-app .pd-app-header__switcher-item:hover {
+	background: var( --ed-mist, #eef2f7 );
+	text-decoration: none;
+}

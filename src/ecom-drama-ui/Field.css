@@ -1,0 +1,88 @@
+.ed-admin-app .ed-field {
+	margin-bottom: 18px;
+}
+
+.ed-admin-app .ed-field:last-child {
+	margin-bottom: 0;
+}
+
+.ed-admin-app .ed-field__label {
+	display: block;
+	font-size: 14px;
+	font-weight: 600;
+	color: var( --ed-ink, #1c2430 );
+	margin-bottom: 7px;
+}
+
+.ed-admin-app .ed-field__input,
+.ed-admin-app .ed-field__select,
+.ed-admin-app .ed-field__textarea {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 0 12px;
+	border: 1px solid var( --ed-line-strong, #c3cdda );
+	border-radius: var( --ed-radius-control, 10px );
+	font-family: var( --ed-font-ui, inherit );
+	font-size: 14px;
+	color: var( --ed-ink, #1c2430 );
+	background: var( --ed-paper, #fff );
+}
+
+.ed-admin-app .ed-field__input,
+.ed-admin-app .ed-field__select {
+	height: 40px;
+}
+
+.ed-admin-app .ed-field__textarea {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	min-height: 88px;
+	resize: vertical;
+}
+
+.ed-admin-app .ed-field__input:focus,
+.ed-admin-app .ed-field__select:focus,
+.ed-admin-app .ed-field__textarea:focus {
+	outline: 3px solid var( --ed-azure-line, #d3e2f5 );
+	border-color: var( --ed-azure, #2f62a8 );
+}
+
+.ed-admin-app .ed-field__input.has-error,
+.ed-admin-app .ed-field__textarea.has-error {
+	border-color: var( --ed-rust-line, #edcac5 );
+}
+
+.ed-admin-app .ed-field__help {
+	font-size: 12.5px;
+	color: var( --ed-ink-3, #8794a4 );
+	margin-top: 6px;
+}
+
+.ed-admin-app .ed-field__error {
+	font-size: 12.5px;
+	color: var( --ed-rust, #b23a2e );
+	margin-top: 6px;
+}
+
+.ed-admin-app .ed-field__select-wrap {
+	position: relative;
+}
+
+.ed-admin-app .ed-field__select {
+	appearance: none;
+	cursor: pointer;
+	padding-right: 36px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.ed-admin-app .ed-field__select-arrow {
+	position: absolute;
+	right: 13px;
+	top: 50%;
+	transform: translateY( -50% );
+	pointer-events: none;
+	color: var( --ed-ink-3, #8794a4 );
+	font-size: 11px;
+}

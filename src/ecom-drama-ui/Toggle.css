@@ -1,0 +1,64 @@
+.ed-admin-app .ed-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer;
+}
+
+.ed-admin-app .ed-toggle.is-disabled {
+	cursor: not-allowed;
+	opacity: 0.5;
+}
+
+.ed-admin-app .ed-toggle__input {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect( 0, 0, 0, 0 );
+	white-space: nowrap;
+	border: 0;
+}
+
+.ed-admin-app .ed-toggle__track {
+	position: relative;
+	display: inline-block;
+	width: 38px;
+	height: 22px;
+	border-radius: var( --ed-radius-pill, 999px );
+	background: var( --ed-line-strong, #c3cdda );
+	transition: background var( --ed-motion-fast, 120ms ) ease;
+	flex-shrink: 0;
+}
+
+.ed-admin-app .ed-toggle__knob {
+	position: absolute;
+	top: 2px;
+	left: 2px;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba( 28, 40, 60, 0.25 );
+	transition: transform var( --ed-motion-fast, 120ms ) ease;
+}
+
+.ed-admin-app .ed-toggle__input:checked + .ed-toggle__track {
+	background: var( --ed-azure, #2f62a8 );
+}
+
+.ed-admin-app .ed-toggle__input:checked + .ed-toggle__track .ed-toggle__knob {
+	transform: translateX( 16px );
+}
+
+.ed-admin-app .ed-toggle__input:focus-visible + .ed-toggle__track {
+	outline: 2px solid var( --ed-ink, #1c2430 );
+	outline-offset: 2px;
+}
+
+.ed-admin-app .ed-toggle__label {
+	font-size: 13.5px;
+	color: var( --ed-ink, #1c2430 );
+}

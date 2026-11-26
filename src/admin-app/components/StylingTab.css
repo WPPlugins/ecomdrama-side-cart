@@ -1,0 +1,179 @@
+.sc-admin-app .sc-range-field {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.sc-admin-app .sc-range-field input[type='range'] {
+	flex: 1 1 auto;
+}
+
+.sc-admin-app .sc-range-field__value {
+	font-size: 12px;
+	font-variant-numeric: tabular-nums;
+	min-width: 40px;
+	text-align: right;
+	color: var( --ed-ink-4, #8794a4 );
+}
+
+.sc-admin-app .sc-icon-picker {
+	display: flex;
+	gap: 8px;
+}
+
+.sc-admin-app .sc-icon-picker__option {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	padding: 6px;
+	background: #fff;
+	border: 1px solid var( --ed-line, #dce3ec );
+	border-radius: 8px;
+	cursor: pointer;
+}
+
+.sc-admin-app .sc-icon-picker__option img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+.sc-admin-app .sc-icon-picker__option.is-selected {
+	border-color: var( --ed-azure, #2f62a8 );
+	box-shadow: 0 0 0 1px var( --ed-azure, #2f62a8 );
+}
+
+.sc-admin-app .sc-icon-picker__none {
+	font-size: 9px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+	color: var( --ed-ink-4, #8794a4 );
+}
+
+/* Floating button / Mini cart icon cards: the title with a small preview. */
+.sc-admin-app .sc-preview-head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.sc-admin-app .sc-preview-head__preview {
+	flex: 0 0 auto;
+}
+
+.sc-admin-app .sc-preview-mask {
+	display: block;
+	width: 22px;
+	height: 22px;
+	background: currentColor;
+	-webkit-mask: var( --sc-preview-icon ) center / contain no-repeat;
+	mask: var( --sc-preview-icon ) center / contain no-repeat;
+}
+
+.sc-admin-app .sc-preview-mask--ink {
+	background: #1c2430;
+}
+
+/* A corner of a screen with the floating button in it. */
+.sc-admin-app .sc-preview-screen {
+	position: relative;
+	display: block;
+	width: 170px;
+	height: 84px;
+	border: 1px solid #dce3ec;
+	border-radius: 8px;
+	background: repeating-linear-gradient( 0deg, #f4f6fa 0 10px, #fff 10px 20px );
+}
+
+/* .sc-trigger (drawer.css): white, grey border and text, a soft shadow;
+   the icon size follows what the button shows. Scaled down to fit. */
+.sc-admin-app .sc-preview-floating {
+	position: absolute;
+	right: 10px;
+	bottom: 10px;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 12px 18px;
+	border: 1px solid #dadada;
+	border-radius: 999px;
+	background: #fff;
+	color: #555;
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1;
+	white-space: nowrap;
+	box-shadow: 0 4px 16px rgba( 20, 24, 32, 0.2 );
+	transform: scale( 0.72 );
+	transform-origin: bottom right;
+}
+
+.sc-admin-app .sc-preview-floating__icon {
+	width: 18px;
+	height: 18px;
+}
+
+.sc-admin-app .sc-preview-floating--badge-none {
+	padding: 18px;
+}
+
+.sc-admin-app .sc-preview-floating--badge-none .sc-preview-floating__icon {
+	width: 32px;
+	height: 32px;
+}
+
+.sc-admin-app .sc-preview-floating--badge-count .sc-preview-floating__icon {
+	width: 26px;
+	height: 26px;
+}
+
+.sc-admin-app .sc-preview-floating--badge-total .sc-preview-floating__icon {
+	width: 24px;
+	height: 24px;
+}
+
+/* A strip of a header with the mini cart icon in its menu. */
+.sc-admin-app .sc-preview-header {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	height: 44px;
+	padding: 0 14px;
+	border: 1px solid #dce3ec;
+	border-radius: 8px;
+	background: #fff;
+	font-size: 13px;
+	color: #1c2430;
+}
+
+.sc-admin-app .sc-preview-mini {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.sc-admin-app .sc-preview-mini__icon {
+	position: relative;
+	display: inline-block;
+}
+
+.sc-admin-app .sc-preview-mini__count {
+	position: absolute;
+	top: -6px;
+	left: 14px;
+	min-width: 15px;
+	height: 15px;
+	padding: 0 4px;
+	border-radius: 999px;
+	box-sizing: border-box;
+	color: #fff;
+	font-size: 9.5px;
+	font-weight: 700;
+	line-height: 15px;
+	text-align: center;
+}
+

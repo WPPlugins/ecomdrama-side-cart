@@ -1,0 +1,55 @@
+.ed-admin-app .ed-wizard-steps {
+	display: flex;
+	list-style: none;
+	margin: 0;
+	padding: 22px 30px;
+	border-bottom: 1px solid var( --ed-line, #dce3ec );
+	background: var( --ed-surface, #fafcfe );
+}
+
+.ed-admin-app .ed-wizard-steps__item {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex: 1;
+	color: var( --ed-ink-3, #8794a4 );
+	font-size: 13px;
+	font-family: var( --ed-font-ui, inherit );
+}
+
+.ed-admin-app .ed-wizard-steps__item:not( :last-child )::after {
+	content: '';
+	flex: 1;
+	height: 1px;
+	margin: 0 12px;
+	background: var( --ed-line, #dce3ec );
+}
+
+.ed-admin-app .ed-wizard-steps__index {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	width: 22px;
+	height: 22px;
+	border-radius: 50%;
+	border: 2px solid var( --ed-line, #dce3ec );
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.ed-admin-app .ed-wizard-steps__item.is-current {
+	color: var( --ed-ink, #1c2430 );
+	font-weight: 600;
+}
+
+.ed-admin-app .ed-wizard-steps__item.is-current .ed-wizard-steps__index {
+	border-color: var( --ed-azure, #2f62a8 );
+	color: var( --ed-azure, #2f62a8 );
+}
+
+.ed-admin-app .ed-wizard-steps__item.is-done .ed-wizard-steps__index {
+	border-color: var( --ed-olive, #4e7a3e );
+	background: var( --ed-olive, #4e7a3e );
+	color: #fff;
+}

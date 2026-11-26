@@ -1,0 +1,18 @@
+.sc-cross-sell-picker-row {
+	padding: 20px 0;
+	border-bottom: 1px solid var( --ed-mist-2, #e6ebf2 );
+}
+
+.sc-cross-sell-picker-row__label {
+	display: block;
+	margin-bottom: 10px;
+	font-size: 14.5px;
+	font-weight: 600;
+	color: var( --ed-ink, #1c2430 );
+}
+
+.sc-cross-sell-picker-row .sc-multi-picker,
+.sc-cross-sell-picker-row .sc-multi-picker__combobox,
+.sc-cross-sell-picker-row .components-combobox-control__input {
+	width: 100%;
+}

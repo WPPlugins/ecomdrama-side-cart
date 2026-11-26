@@ -1,0 +1,156 @@
+/* "Explore more" view (ExplorePlugins.js). Scoped under .ed-admin-app like
+ * every shared component, so wp-admin's generic styles never win. */
+
+.ed-admin-app .ed-explore {
+	font-family: var( --ed-font-ui, inherit );
+	color: var( --ed-ink, #1c2430 );
+	padding: 10px;
+}
+
+.ed-admin-app .ed-explore__intro {
+	margin: 8px 0 22px;
+}
+
+.ed-admin-app .ed-explore__title {
+	margin: 0 0 6px;
+	font-size: 22px;
+	font-weight: 700;
+	letter-spacing: -0.5px;
+	color: var( --ed-ink, #1c2430 );
+}
+
+.ed-admin-app .ed-explore__text {
+	max-width: 640px;
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.6;
+	color: var( --ed-ink-2, #5a6675 );
+}
+
+.ed-admin-app .ed-explore__grid {
+	display: grid;
+	grid-template-columns: repeat( auto-fill, minmax( 300px, 1fr ) );
+	gap: 16px;
+	margin-bottom: 20px;
+}
+
+.ed-admin-app .ed-explore__card {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	padding: 22px;
+	border: 1px solid var( --ed-line, #dce3ec );
+	border-radius: var( --ed-radius-card, 16px );
+	background: var( --ed-paper, #fff );
+}
+
+.ed-admin-app .ed-explore__card.is-skeleton {
+	min-height: 190px;
+	background: linear-gradient( 90deg, var( --ed-mist, #eef2f7 ) 0%, var( --ed-surface, #fafcfe ) 50%, var( --ed-mist, #eef2f7 ) 100% );
+	background-size: 200% 100%;
+	animation: ed-explore-shimmer 1.4s linear infinite;
+}
+
+@keyframes ed-explore-shimmer {
+	from {
+		background-position: 200% 0;
+	}
+	to {
+		background-position: -200% 0;
+	}
+}
+
+.ed-admin-app .ed-explore__card-head {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+}
+
+.ed-admin-app .ed-explore__icon {
+	flex: 0 0 auto;
+	width: 48px;
+	height: 48px;
+	border-radius: 12px;
+}
+
+.ed-admin-app .ed-explore__icon.is-empty {
+	display: block;
+	background: var( --ed-azure-wash, #e8eff9 );
+}
+
+.ed-admin-app .ed-explore__card-title {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.ed-admin-app .ed-explore__name {
+	font-size: 16px;
+	font-weight: 700;
+	letter-spacing: -0.2px;
+}
+
+.ed-admin-app .ed-explore__badge {
+	padding: 2px 9px;
+	border-radius: var( --ed-radius-pill, 999px );
+	background: var( --ed-azure-wash, #e8eff9 );
+	color: var( --ed-azure-press, #24518d );
+	font-family: var( --ed-font-mono, monospace );
+	font-size: 9px;
+}
+
+.ed-admin-app .ed-explore__badge.is-installed {
+	background: var( --ed-olive-wash, #e8f2ea );
+	color: var( --ed-olive, #4e7a3e );
+}
+
+.ed-admin-app .ed-explore__tagline {
+	flex: 1;
+	margin: 0;
+	font-size: 13.5px;
+	line-height: 1.6;
+	color: var( --ed-ink-2, #5a6675 );
+}
+
+.ed-admin-app .ed-explore__notice {
+	margin: 0 0 20px;
+	padding: 14px 18px;
+	border-radius: 12px;
+	background: var( --ed-surface, #fafcfe );
+	border: 1px solid var( --ed-line, #dce3ec );
+	font-size: 13.5px;
+	color: var( --ed-ink-2, #5a6675 );
+}
+
+.ed-admin-app .ed-explore__cta {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 18px;
+	padding: 24px 26px;
+	border-radius: var( --ed-radius-card, 16px );
+	background: var( --ed-ink, #1c2430 );
+	color: #fff;
+}
+
+.ed-admin-app .ed-explore__cta-title {
+	font-size: 18px;
+	font-weight: 700;
+	letter-spacing: -0.3px;
+}
+
+.ed-admin-app .ed-explore__cta-text {
+	max-width: 560px;
+	margin: 4px 0 0;
+	font-size: 13.5px;
+	line-height: 1.55;
+	color: #c3cdda;
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.ed-admin-app .ed-explore__card.is-skeleton {
+		animation: none;
+	}
+}

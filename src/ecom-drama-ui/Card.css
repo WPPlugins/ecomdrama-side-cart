@@ -1,0 +1,50 @@
+.ed-admin-app .ed-card {
+	background: var( --ed-paper, #fff );
+	border: 1px solid var( --ed-line, #dce3ec );
+	overflow: hidden;
+	margin-bottom: 20px;
+	border-radius: var(--ed-radius-card, 16px);
+}
+.ed-admin-app .ed-card:last-child {
+	margin-bottom: 0;
+}
+
+.ed-admin-app .ed-card__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 20px 24px;
+	border-bottom: 1px solid var( --ed-line, #dce3ec );
+	flex-wrap: wrap;
+}
+.ed-admin-app .ed-card__header > *{
+	order: 2;
+}
+.ed-admin-app .ed-card__header .notice,
+.ed-admin-app .ed-card__header > .error{
+	order: 0;
+	width: 100%;
+}
+
+.ed-admin-app .ed-card__header h1,
+.ed-admin-app .ed-card__header h2 {
+	margin: 0;
+	font-size: 19px;
+	font-weight: 700;
+	letter-spacing: -0.5px;
+	color: var( --ed-ink, #1c2430 );
+}
+
+.ed-admin-app .ed-card__body {
+	padding: 24px;
+}
+
+.ed-admin-app .ed-card__footer {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 16px 24px;
+	background: var( --ed-surface, #fafcfe );
+	border-top: 1px solid var( --ed-line, #dce3ec );
+}

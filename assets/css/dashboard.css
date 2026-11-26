@@ -1,0 +1,620 @@
+/**
+ * The "EcomDrama" landing page — see templates/dashboard.php. Colours and
+ * sizes come from the EcomDrama design tokens (assets/css/tokens.css), each
+ * with a fallback.
+ */
+
+/* WordPress core's #wpcontent only ever sets padding-left (20px), never a
+   matching padding-right — compensated here. */
+.sc-dashboard-page {
+	margin-right: 20px;
+	max-width: 1240px;
+}
+
+.sc-dashboard-page,
+.sc-dashboard-page * {
+	box-sizing: border-box;
+}
+
+.sc-dashboard-page h1,
+.sc-dashboard-page h2,
+.sc-dashboard-page h3,
+.sc-dashboard-page p {
+	font-family: var( --ed-font-ui, inherit );
+	margin: 0;
+}
+
+.sc-dashboard-page a {
+	text-decoration: none;
+}
+
+/* ---------- Toolbar ---------- */
+
+.sc-dashboard__toolbar {
+	display: flex;
+	align-items: center;
+	gap: 13px;
+	flex-wrap: wrap;
+	padding: 16px 22px;
+	background: var( --ed-paper, #fff );
+	border: 1px solid var( --ed-line, #dce3ec );
+	border-radius: var( --ed-radius-card, 16px ) var( --ed-radius-card, 16px ) 0 0;
+}
+
+.sc-dashboard__brand {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.sc-dashboard__logo {
+	width: 30px;
+	height: 30px;
+	object-fit: contain;
+	flex: 0 0 auto;
+}
+
+.sc-dashboard__brand-name {
+	font-size: 14.5px;
+	font-weight: 700;
+	color: var( --ed-ink, #1c2430 );
+	line-height: 1.2;
+}
+
+.sc-dashboard__brand-meta {
+	font-size: 12px;
+	color: var( --ed-ink-3, #8794a4 );
+}
+
+.sc-dashboard__actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-left: auto;
+	flex-wrap: wrap;
+}
+
+.sc-dashboard__btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	height: 32px;
+	padding: 0 12px;
+	border-radius: var( --ed-radius-control, 10px );
+	border: 1px solid var( --ed-line, #dce3ec );
+	background: var( --ed-paper, #fff );
+	color: var( --ed-ink, #1c2430 );
+	font-family: var( --ed-font-ui, inherit );
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background var( --ed-motion-fast, 120ms );
+}
+
+.sc-dashboard__btn:hover {
+	background: var( --ed-mist, #eef2f7 );
+	color: var( --ed-ink, #1c2430 );
+}
+
+/* ---------- Hero ---------- */
+
+.sc-dashboard__hero {
+	display: flex;
+	gap: 40px;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	padding: 40px 24px 36px;
+	background: var( --ed-ink, #1c2430 );
+	color: #eef3f9;
+	border-left: 1px solid var( --ed-line, #dce3ec );
+	border-right: 1px solid var( --ed-line, #dce3ec );
+}
+
+.sc-dashboard__hero-main {
+	flex: 1.4;
+	min-width: 320px;
+}
+
+.sc-dashboard__eyebrow,
+.sc-dashboard__section-eyebrow {
+	font-family: var( --ed-font-mono, monospace );
+	font-size: 10.5px;
+	font-weight: 500;
+	letter-spacing: 1.4px;
+	text-transform: uppercase;
+	margin-bottom: 14px;
+}
+
+.sc-dashboard__eyebrow {
+	color: #8fb2da;
+}
+
+.sc-dashboard__section-eyebrow {
+	color: var( --ed-ink-3, #8794a4 );
+}
+
+.sc-dashboard__hero-title {
+	font-size: 32px;
+	line-height: 1.16;
+	letter-spacing: -1.3px;
+	font-weight: 800;
+	max-width: 17em;
+	margin-bottom: 14px;
+	color: #fff;
+}
+
+.sc-dashboard__hero-body {
+	font-size: 14.5px;
+	line-height: 1.65;
+	color: #afc0d4;
+	max-width: 40em;
+}
+
+.sc-dashboard__hero-actions {
+	display: flex;
+	gap: 9px;
+	margin-top: 22px;
+	flex-wrap: wrap;
+}
+
+.sc-dashboard__btn--primary {
+	border: none;
+	background: #fff;
+	color: var( --ed-ink, #1c2430 );
+	height: 40px;
+	padding: 0 16px;
+	font-size: 13.5px;
+}
+
+.sc-dashboard__btn--primary:hover {
+	background: #dde6f1;
+	color: var( --ed-ink, #1c2430 );
+}
+
+.sc-dashboard__btn--outline {
+	height: 40px;
+	padding: 0 16px;
+	border: 1px solid #3b4757;
+	background: transparent;
+	color: #eef3f9;
+	font-size: 13.5px;
+}
+
+.sc-dashboard__btn--outline:hover {
+	background: #28323f;
+	color: #eef3f9;
+}
+
+.sc-dashboard__hero-features {
+	flex: 1;
+	min-width: 260px;
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.sc-dashboard__feature {
+	border-left: 2px solid var( --ed-line, #dce3ec );
+	padding: 2px 0 2px 14px;
+}
+
+.sc-dashboard__feature--azure {
+	border-left-color: var( --ed-azure, #2f62a8 );
+}
+
+.sc-dashboard__feature--plum {
+	border-left-color: var( --ed-plum, #6e4b8e );
+}
+
+.sc-dashboard__feature--olive {
+	border-left-color: var( --ed-olive, #4e7a3e );
+}
+
+.sc-dashboard__feature-title {
+	font-size: 13.5px;
+	font-weight: 700;
+	margin-bottom: 4px;
+	color: #fff;
+}
+
+.sc-dashboard__feature-body {
+	font-size: 12.5px;
+	line-height: 1.55;
+	color: #8794a4;
+}
+
+/* ---------- Steps + testimonial ---------- */
+
+.sc-dashboard__split {
+	display: flex;
+	flex-wrap: wrap;
+	background: var( --ed-paper, #fff );
+	border-left: 1px solid var( --ed-line, #dce3ec );
+	border-right: 1px solid var( --ed-line, #dce3ec );
+	border-bottom: 1px solid var( --ed-mist-2, #e6ebf2 );
+}
+
+.sc-dashboard__steps {
+	flex: 1.5;
+	min-width: 340px;
+	padding: 26px 24px;
+	border-right: 1px solid var( --ed-mist-2, #e6ebf2 );
+}
+
+.sc-dashboard__steps-grid {
+	display: grid;
+	grid-template-columns: repeat( auto-fit, minmax( 190px, 1fr ) );
+	gap: 18px;
+}
+
+.sc-dashboard__step-num {
+	font-family: var( --ed-font-mono, monospace );
+	font-size: 11px;
+	color: var( --ed-azure, #2f62a8 );
+	margin-bottom: 7px;
+}
+
+.sc-dashboard__step-title {
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: -0.2px;
+	margin-bottom: 5px;
+	color: var( --ed-ink, #1c2430 );
+}
+
+.sc-dashboard__step-body {
+	font-size: 12.5px;
+	line-height: 1.55;
+	color: var( --ed-ink-3, #8794a4 );
+}
+
+.sc-dashboard__step-with {
+	display: block;
+	margin-top: 2px;
+	font-family: var( --ed-font-mono, monospace );
+	font-size: 10.5px;
+	font-weight: 400;
+	letter-spacing: 0.4px;
+	text-transform: uppercase;
+	color: var( --ed-azure, #2f62a8 );
+}
+
+/* "Better together": the paid plugins that plug into the drawer. */
+.sc-dashboard__together {
+	flex: 1;
+	min-width: 260px;
+	padding: 26px 24px;
+	background: var( --ed-surface, #fafcfe );
+}
+
+.sc-dashboard__together-list {
+	display: grid;
+	gap: 14px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.sc-dashboard__together-list li {
+	margin: 0;
+	font-size: 12.5px;
+	line-height: 1.55;
+	color: var( --ed-ink-3, #8794a4 );
+}
+
+.sc-dashboard__together-list a {
+	display: block;
+	margin-bottom: 2px;
+	font-size: 14px;
+	font-weight: 700;
+	color: var( --ed-azure, #2f62a8 );
+}
+
+.sc-dashboard__together-list a:hover,
+.sc-dashboard__together-list a:focus {
+	color: var( --ed-azure-press, #24518d );
+	text-decoration: underline;
+}
+
+/* ---------- Rating ---------- */
+
+.sc-dashboard__rate {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	flex-wrap: wrap;
+	padding: 12px 22px;
+	background: var( --ed-azure-wash, #e8eff9 );
+	border-left: 1px solid var( --ed-line, #dce3ec );
+	border-right: 1px solid var( --ed-line, #dce3ec );
+}
+
+.sc-dashboard__rate-stars {
+	font-size: 16px;
+	letter-spacing: 2px;
+	color: #e0a100;
+}
+
+.sc-dashboard__rate-text {
+	flex: 1;
+	min-width: 220px;
+	font-size: 13.5px;
+	color: var( --ed-ink, #1c2430 );
+}
+
+/* ---------- Shelf ---------- */
+
+.sc-dashboard__shelf {
+	padding: 26px 24px 28px;
+	background: var( --ed-paper, #fff );
+	border-left: 1px solid var( --ed-line, #dce3ec );
+	border-right: 1px solid var( --ed-line, #dce3ec );
+	border-bottom: 1px solid var( --ed-line, #dce3ec );
+	border-radius: 0 0 var( --ed-radius-card, 16px ) var( --ed-radius-card, 16px );
+}
+
+.sc-dashboard__shelf-head {
+	display: flex;
+	align-items: baseline;
+	gap: 12px;
+	flex-wrap: wrap;
+	margin-bottom: 6px;
+}
+
+.sc-dashboard__shelf-title {
+	font-size: 17px;
+	font-weight: 700;
+	letter-spacing: -0.4px;
+	color: var( --ed-ink, #1c2430 );
+}
+
+.sc-dashboard__shelf-count {
+	margin-left: auto;
+	font-size: 12.5px;
+	color: var( --ed-ink-3, #8794a4 );
+}
+
+.sc-dashboard__shelf-intro {
+	font-size: 13.5px;
+	color: var( --ed-ink-2, #5a6675 );
+	max-width: 60em;
+	margin-bottom: 20px;
+}
+
+.sc-dashboard__shelf-grid {
+	display: grid;
+	grid-template-columns: repeat( 3, minmax( 0, 1fr ) );
+	gap: 14px;
+	margin-top: 15px;
+}
+
+@media ( max-width: 960px ) {
+	.sc-dashboard__shelf-grid,
+	.sc-dashboard__mystery-grid {
+		grid-template-columns: repeat( 2, minmax( 0, 1fr ) );
+	}
+}
+
+@media ( max-width: 680px ) {
+	.sc-dashboard__shelf-grid,
+	.sc-dashboard__mystery-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.sc-dashboard__plugin-card {
+	display: flex;
+	flex-direction: column;
+	gap: 11px;
+	padding: 18px;
+	border: 1px solid var( --ed-line, #dce3ec );
+	border-radius: var( --ed-radius-card, 16px );
+	background: var( --ed-paper, #fff );
+}
+
+.sc-dashboard__plugin-card-head {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+}
+
+.sc-dashboard__plugin-icon {
+	width: 36px;
+	height: 36px;
+	border-radius: var( --ed-radius-control, 10px );
+	background: var( --ed-mist, #eef2f7 );
+	object-fit: contain;
+	padding: 6px;
+	flex: 0 0 auto;
+}
+
+.sc-dashboard__plugin-card-title {
+	flex: 1;
+	min-width: 0;
+}
+
+.sc-dashboard__plugin-name {
+	font-size: 15px;
+	font-weight: 700;
+	letter-spacing: -0.3px;
+	line-height: 1.25;
+	color: var( --ed-ink, #1c2430 );
+}
+
+.sc-dashboard__plugin-tag {
+	font-family: var( --ed-font-mono, monospace );
+	font-size: 10.5px;
+	letter-spacing: 0.6px;
+	text-transform: uppercase;
+	color: var( --ed-ink-3, #8794a4 );
+	margin-top: 4px;
+}
+
+.sc-dashboard__plugin-status {
+	display: inline-flex;
+	align-items: center;
+	padding: 3px 9px;
+	border-radius: var( --ed-radius-pill, 999px );
+	font-size: 11.5px;
+	font-weight: 700;
+	background: var( --ed-olive-wash, #e8f2ea );
+	color: var( --ed-olive, #4e7a3e );
+	flex: 0 0 auto;
+	white-space: nowrap;
+}
+
+.sc-dashboard__plugin-status.is-badge {
+	background: var( --ed-azure-wash, #e8eff9 );
+	color: var( --ed-azure, #2f62a8 );
+}
+
+.sc-dashboard__plugin-desc {
+	font-size: 13px;
+	line-height: 1.55;
+	color: var( --ed-ink-2, #5a6675 );
+}
+
+.sc-dashboard__plugin-action {
+	align-self: flex-start;
+	margin-top: auto;
+}
+
+/* ---------- Divider ---------- */
+
+.sc-dashboard__divider {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 22px 0 14px;
+}
+
+.sc-dashboard__divider-line {
+	height: 1px;
+	flex: 1;
+	background: var( --ed-mist-2, #e6ebf2 );
+}
+
+.sc-dashboard__divider-label {
+	font-family: var( --ed-font-mono, monospace );
+	font-size: 10.5px;
+	letter-spacing: 1.4px;
+	text-transform: uppercase;
+	color: var( --ed-line-strong, #c3cdda );
+	white-space: nowrap;
+}
+
+/* ---------- Mystery cards ---------- */
+
+.sc-dashboard__mystery-grid {
+	display: grid;
+	grid-template-columns: repeat( 3, minmax( 0, 1fr ) );
+	gap: 14px;
+}
+
+.sc-dashboard__mystery-card {
+	position: relative;
+	border: 1px solid var( --ed-mist-2, #e6ebf2 );
+	border-radius: var( --ed-radius-card, 16px );
+	padding: 18px;
+	background: var( --ed-paper, #fff );
+	overflow: hidden;
+	user-select: none;
+}
+
+.sc-dashboard__mystery-veil {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	filter: blur( 6px );
+	opacity: 0.55;
+	pointer-events: none;
+}
+
+.sc-dashboard__mystery-head {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 4px;
+}
+
+.sc-dashboard__skeleton-mark {
+	width: 36px;
+	height: 36px;
+	border-radius: var( --ed-radius-control, 10px );
+	background: var( --ed-line-strong, #c3cdda );
+	flex: 0 0 auto;
+}
+
+.sc-dashboard__skeleton-status {
+	margin-left: auto;
+	width: 64px;
+	height: 18px;
+	border-radius: var( --ed-radius-pill, 999px );
+	background: var( --ed-mist-2, #e6ebf2 );
+	flex: 0 0 auto;
+}
+
+.sc-dashboard__skeleton-line {
+	display: block;
+	height: 9px;
+	border-radius: var( --ed-radius-pill, 999px );
+	background: var( --ed-mist-2, #e6ebf2 );
+	width: 100%;
+}
+
+.sc-dashboard__skeleton-line--title {
+	height: 12px;
+	width: 70%;
+	background: var( --ed-line-strong, #c3cdda );
+}
+
+.sc-dashboard__skeleton-line--short {
+	width: 55%;
+}
+
+.sc-dashboard__skeleton-btn {
+	display: block;
+	margin-top: 4px;
+	height: 30px;
+	width: 88px;
+	border-radius: var( --ed-radius-control, 10px );
+	background: var( --ed-mist-2, #e6ebf2 );
+}
+
+.sc-dashboard__mystery-footer {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 14px;
+	margin-top: 18px;
+	flex-wrap: wrap;
+	text-align: center;
+}
+
+.sc-dashboard__mystery-note {
+	font-size: 13px;
+	color: var( --ed-ink-3, #8794a4 );
+}
+
+/* ---------- Footer links ---------- */
+
+.sc-dashboard__footer {
+	display: grid;
+	grid-template-columns: repeat( auto-fit, minmax( 200px, 1fr ) );
+	gap: 14px;
+	padding: 20px 24px;
+	margin-top: 14px;
+	background: var( --ed-surface, #fafcfe );
+	border: 1px solid var( --ed-line, #dce3ec );
+	border-radius: var( --ed-radius-card, 16px );
+}
+
+.sc-dashboard__footer-link {
+	font-size: 13.5px;
+	font-weight: 700;
+	color: var( --ed-azure, #2f62a8 );
+}
+
+.sc-dashboard__footer-link:hover {
+	color: var( --ed-azure-press, #24518d );
+}

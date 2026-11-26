@@ -1,0 +1,22 @@
+.ed-admin-app .ed-color-field__row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.ed-admin-app .ed-color-field__swatch {
+	width: 40px;
+	height: 40px;
+	padding: 2px;
+	border: 1px solid var( --ed-line-strong, #c3cdda );
+	border-radius: var( --ed-radius-control, 10px );
+	background: #fff;
+	cursor: pointer;
+	flex: 0 0 auto;
+}
+
+.ed-admin-app .ed-color-field__hex {
+	width: 110px;
+	font-family: var( --ed-font-mono, monospace );
+	text-transform: lowercase;
+}

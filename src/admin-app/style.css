@@ -1,0 +1,84 @@
+.sc-admin-app .ed-card.sc-editor-card {
+	padding: 22px;
+	margin-bottom: 16px;
+}
+
+.sc-editor-card__title {
+	font-size: 15.5px;
+	font-weight: 700;
+}
+
+.sc-editor-card__subtitle {
+	font-size: 13px;
+	color: var( --ed-ink-3, #8794a4 );
+	margin-top: 2px;
+	margin-bottom: 16px;
+}
+
+.sc-admin-app .sc-settings-help-code,
+.sc-admin-app .ed-settings-row code,
+.sc-admin-app .sc-shortcode code {
+	padding: 1px 5px;
+	border-radius: 4px;
+	background: var( --ed-azure-wash, #e8eff9 );
+	font-size: 12px;
+}
+
+.sc-admin-app .sc-shortcode {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+/* "Your theme shows a cart icon? …" between the theme icon and our icon. */
+.sc-admin-app .sc-settings-tip {
+	margin: 12px 0;
+	padding: 8px 12px;
+	border: 1px solid var( --ed-azure-line, #d3e2f5 );
+	border-radius: var( --ed-radius-control, 10px );
+	background: var( --ed-azure-wash, #e8eff9 );
+	color: var( --ed-ink, #1c2430 );
+	font-size: 12.5px;
+	line-height: 1.45;
+}
+
+/* General → "Where shoppers open the cart": one panel per way. */
+.sc-admin-app .sc-way {
+	margin: 0 0 12px;
+	padding: 14px 16px 2px;
+	border: 1px solid var( --ed-line, #e6ebf2 );
+	border-radius: var( --ed-radius-control, 10px );
+}
+
+.sc-admin-app .sc-way:last-of-type {
+	padding-bottom: 14px;
+}
+
+.sc-admin-app .sc-way__head {
+	margin-bottom: 4px;
+}
+
+.sc-admin-app .sc-way__title {
+	font-size: 14px;
+	font-weight: 700;
+	color: var( --ed-ink, #1c2430 );
+}
+
+.sc-admin-app .sc-way__intro {
+	margin-top: 2px;
+	font-size: 13px;
+	line-height: 1.5;
+	color: var( --ed-ink-3, #8794a4 );
+}
+
+.sc-admin-app .sc-way__styling {
+	display: inline-block;
+	margin-top: 6px;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: var( --ed-azure-wash, #e8eff9 );
+	color: var( --ed-azure, #2f62a8 );
+	font-size: 12px;
+	font-weight: 600;
+}
+

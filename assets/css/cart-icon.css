@@ -1,0 +1,108 @@
+/*
+ * Side Cart icon ([side_cart_icon] shortcode, "Side Cart icon" block —
+ * Sidecart_Cart_Icon). Loaded on every page while Side Cart is on and in the
+ * block editor; drawer.css isn't (cart / checkout pages, editor).
+ *
+ * The icon takes the surrounding text colour and size, so it fits a
+ * header or menu as it is: the image is a mask filled with currentColor,
+ * sized in em.
+ */
+
+.sc-cart-icon {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4em;
+	color: inherit;
+	text-decoration: none;
+	line-height: 1;
+	vertical-align: middle;
+	cursor: pointer;
+}
+
+.sc-cart-icon:hover,
+.sc-cart-icon:focus {
+	color: inherit;
+	text-decoration: none;
+}
+
+.sc-cart-icon:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+	border-radius: 2px;
+}
+
+.sc-cart-icon__icon {
+	position: relative;
+	display: block;
+	flex: 0 0 auto;
+	width: 1.5em;
+	height: 1.5em;
+	background-color: currentColor;
+	-webkit-mask-image: var( --sc-icon-url );
+	mask-image: var( --sc-icon-url );
+	-webkit-mask-repeat: no-repeat;
+	mask-repeat: no-repeat;
+	-webkit-mask-position: center;
+	mask-position: center;
+	-webkit-mask-size: contain;
+	mask-size: contain;
+}
+
+.sc-cart-icon__label {
+	white-space: nowrap;
+}
+
+.sc-cart-icon__data {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4em;
+}
+
+/* Count: a small bubble on the icon's corner (beside the text when there is no icon). */
+.sc-cart-icon__count {
+	display: none;
+	min-width: 1.5em;
+	height: 1.5em;
+	padding: 0 0.35em;
+	border-radius: 999px;
+	background: var( --sc-cart-icon-badge, #2f62a8 );
+	color: #fff;
+	font-size: 0.65em;
+	font-weight: 700;
+	line-height: 1.5em;
+	text-align: center;
+	box-sizing: border-box;
+}
+
+.sc-cart-icon__icon + .sc-cart-icon__label + .sc-cart-icon__data .sc-cart-icon__count,
+.sc-cart-icon__icon + .sc-cart-icon__data .sc-cart-icon__count {
+	position: absolute;
+	top: -0.45em;
+	left: 1.05em;
+}
+
+.sc-cart-icon__total {
+	display: none;
+	white-space: nowrap;
+	font-weight: 600;
+}
+
+.sc-cart-icon--badge-count .sc-cart-icon__count,
+.sc-cart-icon--badge-both .sc-cart-icon__count {
+	display: inline-block;
+}
+
+.sc-cart-icon--badge-total .sc-cart-icon__total,
+.sc-cart-icon--badge-both .sc-cart-icon__total {
+	display: inline;
+}
+
+/* An empty cart shows no "0" bubble. */
+.sc-cart-icon__data[data-count="0"] .sc-cart-icon__count {
+	display: none;
+}
+
+.sc-cart-icon-block {
+	line-height: 1;
+}

@@ -1,0 +1,26 @@
+.ed-admin-app .ed-segmented {
+	display: inline-flex;
+	padding: 3px;
+	background: var( --ed-mist-2, #e6ebf2 );
+	border-radius: 11px;
+	gap: 2px;
+}
+
+.ed-admin-app .ed-segmented__option {
+	border: 0;
+	background: transparent;
+	font-family: var( --ed-font-ui, inherit );
+	font-size: 13px;
+	font-weight: 600;
+	color: var( --ed-ink-2, #5a6675 );
+	padding: 7px 14px;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: background var( --ed-motion-fast, 120ms ) ease, color var( --ed-motion-fast, 120ms ) ease;
+}
+
+.ed-admin-app .ed-segmented__option.is-active {
+	background: var( --ed-paper, #fff );
+	color: var( --ed-ink, #1c2430 );
+	box-shadow: 0 1px 2px rgba( 28, 40, 60, 0.12 );
+}

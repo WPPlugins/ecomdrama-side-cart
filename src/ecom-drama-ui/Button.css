@@ -1,0 +1,112 @@
+/* Scoped under .ed-admin-app (the class every EcomDrama React mount div
+ * shares, not a specific plugin/page) so these rules reliably beat
+ * wp-admin's own generic input/button/select CSS on specificity, without
+ * coupling this shared component library to one particular page. */
+.ed-admin-app .ed-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 7px;
+	border: 0;
+	border-radius: var( --ed-radius-control, 10px );
+	font-family: var( --ed-font-ui, inherit );
+	font-weight: 600;
+	cursor: pointer;
+	text-decoration: none;
+	white-space: nowrap;
+	transition: background var( --ed-motion-fast, 120ms ) ease, border-color var( --ed-motion-fast, 120ms ) ease;
+}
+
+.ed-admin-app .ed-btn:disabled,
+.ed-admin-app .ed-btn.is-busy {
+	cursor: not-allowed;
+	opacity: 0.55;
+}
+
+.ed-admin-app .ed-btn--sm {
+	height: 28px;
+	padding: 0 12px;
+	font-size: 12.5px;
+	border-radius: 8px;
+}
+
+.ed-admin-app .ed-btn--md {
+	height: 40px;
+	padding: 0 18px;
+	font-size: 14px;
+}
+
+.ed-admin-app .ed-btn--lg {
+	height: 48px;
+	padding: 0 24px;
+	font-size: 15px;
+	border-radius: 12px;
+}
+
+.ed-admin-app .ed-btn--primary {
+	background: var( --ed-azure, #2f62a8 );
+	color: #fff !important;
+	box-shadow: 0 1px 2px rgba( 30, 70, 130, 0.25 );
+}
+.ed-admin-app .ed-btn--primary:hover:not( :disabled ) {
+	background: var( --ed-azure-press, #24518d );
+}
+
+.ed-admin-app .ed-btn--secondary {
+	background: var( --ed-paper, #fff );
+	color: var( --ed-ink, #1c2430 );
+	border: 1px solid var( --ed-line-strong, #c3cdda );
+}
+.ed-admin-app .ed-btn--secondary:hover:not( :disabled ) {
+	background: var( --ed-mist, #eef2f7 );
+	border-color: var( --ed-ink-3, #8794a4 );
+}
+
+.ed-admin-app .ed-btn--quiet {
+	background: transparent;
+	color: var( --ed-ink-2, #5a6675 );
+}
+.ed-admin-app .ed-btn--quiet:hover:not( :disabled ) {
+	background: var( --ed-mist-2, #e6ebf2 );
+	color: var( --ed-ink, #1c2430 );
+}
+
+.ed-admin-app .ed-btn--destructive {
+	background: var( --ed-paper, #fff );
+	color: var( --ed-rust, #b23a2e );
+	border: 1px solid var( --ed-rust-line, #edcac5 );
+}
+.ed-admin-app .ed-btn--destructive:hover:not( :disabled ) {
+	background: var( --ed-rust-wash, #fbe9e7 );
+}
+
+.ed-admin-app .ed-btn--pro {
+	background: var( --ed-plum-wash, #f3edf8 );
+	color: var( --ed-plum, #6e4b8e );
+	border: 1px solid var( --ed-plum-line, #dfd1ec );
+}
+.ed-admin-app .ed-btn--pro:hover:not( :disabled ) {
+	background: var( --ed-plum-wash-hover, #eae0f4 );
+}
+
+.ed-admin-app .ed-btn__spinner {
+	width: 13px;
+	height: 13px;
+	border-radius: 999px;
+	border: 2px solid rgba( 255, 255, 255, 0.4 );
+	border-top-color: currentColor;
+	display: inline-block;
+	animation: ed-btn-spin 0.6s linear infinite;
+}
+
+@keyframes ed-btn-spin {
+	to {
+		transform: rotate( 360deg );
+	}
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.ed-admin-app .ed-btn__spinner {
+		animation: none;
+	}
+}
